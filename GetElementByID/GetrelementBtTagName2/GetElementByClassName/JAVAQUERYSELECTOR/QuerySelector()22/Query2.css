@@ -1,0 +1,91 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:#e1e6e7;
+    padding:200px;
+}
+.card{
+    max-width:750px;
+    background-color:#f0f0f0;
+    max-width:100vh;
+    border-radius:15px;
+    align-items:center;
+    justify-content:center;
+    border:1px solid#ddd;
+    padding:80px 20px;
+    margin:30px auto;
+    box-shadow:0 8px 10px rgba(157, 10, 225, 0.12);
+    cursor:pointer;
+}
+h1{
+    text-align:center;
+    color:black;
+    font-size:32px;
+    font-weight:bold;
+   
+}
+.Desc{
+    text-align:center;
+    color:#666;
+    font-size: 15px;
+    margin-bottom:50px;
+}
+label{
+    display:block;
+    font-size:14px;
+    color:#555;
+    margin-bottom:5px;
+}
+input{
+    width:100%;
+    padding:8px 18px;
+    margin-bottom:10px;
+    box-shadow:0 5px 8px rgba(37, 24, 222, 0.12); 
+    cursor:pointer;
+    border:1px solid#f0f0f0;
+    border-radius:50px;
+
+}
+input:hover{
+    background:rgb(206, 208, 209);
+    box-shadow: 0 1px 8px rgba(7, 9, 117, 0.12);
+}
+.button-groub{
+     display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:8px;
+    background:rgb(239, 236, 236);
+    box-shadow:0 7px 10px rgba(30, 29, 30, 0.12);
+    padding:10px;
+    border:1px solid#f6f6f6;
+    border-radius:10px;
+    border:none;
+}
+.button-groub:hover{
+    background:#d0d8da;
+}
+button{
+    background:white;
+    color:black;
+    border:1px solid#ddd;
+    padding:8px;
+    border-radius:50px;
+    box-shadow:0 10px 10px rgba(7, 9, 117, 0.12);
+    font-weight:bold;
+    border:none;
+    transform:
+    translateY(0.3s)scaleX(1.05);
+    cursor:pointer;
+    font-size:14px;
+
+}
+button:hover{
+    background:darkgray;
+    box-shadow:0 5px 18px rgba(7, 9, 117, 0.12);
+    color:black;
+    opacity: 0.8;
+} 
